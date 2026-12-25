@@ -1,0 +1,12 @@
+from typing import List, Dict
+
+#always make a data stucture to store our result to return it later on 
+def group_names_and_scores(names: List[str], scores: List[int]) -> Dict[str, int]:
+    results = {}
+
+    for name, score in zip(names,scores):
+        results[name] = score 
+# do not modify below this line
+print(group_names_and_scores(["Alice", "Bob", "Charlie"], [90, 80, 70]))
+print(group_names_and_scores(["Jane", "Carol", "Charlie"], [25, 100, 60]))
+print(group_names_and_scores(["Doug", "Bob", "Tommy"], [80, 90, 100]))
